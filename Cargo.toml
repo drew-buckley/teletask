@@ -1,0 +1,9 @@
+[package]
+name = "teletask"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+async-trait = "0.1.89"
+tokio = { version = "1.47.1", features = ["full"] }
